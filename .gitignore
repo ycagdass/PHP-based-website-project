@@ -1,0 +1,45 @@
+# Gizli dosyalar
+config.php
+admin sayfası/config.php
+
+# Log dosyaları
+error_log
+*.log
+
+# Yüklenen dosyalar (isteğe bağlı - bu dosyaları dahil etmek isteyebilirsiniz)
+# uploads/
+# !uploads/.gitkeep
+
+# Geçici dosyalar
+*.tmp
+*.temp
+*~
+
+# OS dosyaları
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE dosyaları
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# PHP cache
+*.cache
+
+# Backup dosyaları
+*.backup
+*.bak
+*.orig
+
+# Environment dosyaları
+.env
+.env.local
+.env.production
